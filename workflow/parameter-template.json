@@ -1,0 +1,11 @@
+{
+  "inputBam":       { "description": "Coordinate-sorted BAM (S3 URI)", "optional": false },
+  "inputBai":       { "description": "BAM index .bai (S3 URI)", "optional": false },
+  "referenceFasta": { "description": "GRCh38 reference FASTA (S3 URI)", "optional": false },
+  "referenceFai":   { "description": "GRCh38 reference .fai (S3 URI)", "optional": false },
+  "containerUri":   { "description": "ECR URI of the Parabricks image", "optional": false },
+  "outputPrefix":   { "description": "Output file prefix", "optional": true },
+  "numGpus":        { "description": "GPU count (default 4)", "optional": true },
+  "taskCpus":       { "description": "vCPU request (default 48)", "optional": true },
+  "taskMemGiB":     { "description": "Memory GiB (default 180)", "optional": true }
+}

@@ -1,0 +1,11 @@
+{
+  "inputBam":       "s3://YOUR_BUCKET/path/to/sorted.bam",
+  "inputBai":       "s3://YOUR_BUCKET/path/to/sorted.bam.bai",
+  "referenceFasta": "s3://YOUR_BUCKET/ref/Homo_sapiens_assembly38.fasta",
+  "referenceFai":   "s3://YOUR_BUCKET/ref/Homo_sapiens_assembly38.fasta.fai",
+  "containerUri":   "123456789012.dkr.ecr.us-east-1.amazonaws.com/parabricks:4.5.1-1",
+  "outputPrefix":   "sample",
+  "numGpus":        4,
+  "taskCpus":       48,
+  "taskMemGiB":     180
+}
